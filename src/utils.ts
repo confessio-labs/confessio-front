@@ -129,6 +129,10 @@ export const getHolidayWarningReason = (
   );
 };
 
+// Also caps the number of groups before the backend falls back to dioceses.
+// Chosen with bench/aggregation-limit; see its REPORT.md.
+const SEARCH_LIMIT = 150;
+
 export const fetchChurchesWithWebsites = async ({
   min_lat,
   min_lng,
@@ -149,6 +153,7 @@ export const fetchChurchesWithWebsites = async ({
     min_lng: min_lng.toString(),
     max_lat: max_lat.toString(),
     max_lng: max_lng.toString(),
+    limit: SEARCH_LIMIT.toString(),
   });
 
   if (date_filter) {

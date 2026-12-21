@@ -1,0 +1,1898 @@
+[
+  {
+    "scenario": "start-view/phone",
+    "limit": 40,
+    "mode": "diocese",
+    "aggs": 6,
+    "pins": 0,
+    "markers": 6,
+    "settleMs": 1327,
+    "loadBlockingMs": 406,
+    "loadJankMs": 599,
+    "loadMaxTaskMs": 196,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "29.8",
+    "requestedBounds": "48.7308,2.4692,49.0487,2.2014",
+    "samples": [
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 0,
+        "settleMs": 5800,
+        "loadBlockingMs": 3798,
+        "loadJankMs": 4969,
+        "loadMaxTaskMs": 1044,
+        "panBlockingMs": 5809,
+        "panJankMs": 5340,
+        "panMaxTaskMs": 569,
+        "load": 29.818359375
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1327,
+        "loadBlockingMs": 406,
+        "loadJankMs": 599,
+        "loadMaxTaskMs": 196,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 5.8974609375
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1309,
+        "loadBlockingMs": 371,
+        "loadJankMs": 569,
+        "loadMaxTaskMs": 196,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.6904296875
+      }
+    ]
+  },
+  {
+    "scenario": "start-view/phone",
+    "limit": 60,
+    "mode": "diocese",
+    "aggs": 6,
+    "pins": 0,
+    "markers": 6,
+    "settleMs": 1146,
+    "loadBlockingMs": 370,
+    "loadJankMs": 580,
+    "loadMaxTaskMs": 190,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "11.5",
+    "requestedBounds": "48.7308,2.4692,49.0487,2.2014",
+    "samples": [
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1353,
+        "loadBlockingMs": 370,
+        "loadJankMs": 583,
+        "loadMaxTaskMs": 196,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 11.51123046875
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1056,
+        "loadBlockingMs": 370,
+        "loadJankMs": 580,
+        "loadMaxTaskMs": 190,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.578125
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1146,
+        "loadBlockingMs": 351,
+        "loadJankMs": 467,
+        "loadMaxTaskMs": 186,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.6337890625
+      }
+    ]
+  },
+  {
+    "scenario": "start-view/phone",
+    "limit": 80,
+    "mode": "diocese",
+    "aggs": 6,
+    "pins": 0,
+    "markers": 6,
+    "settleMs": 1258,
+    "loadBlockingMs": 395,
+    "loadJankMs": 570,
+    "loadMaxTaskMs": 190,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "23.6",
+    "requestedBounds": "48.7308,2.4692,49.0487,2.2014",
+    "samples": [
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 5560,
+        "loadBlockingMs": 2500,
+        "loadJankMs": 3667,
+        "loadMaxTaskMs": 819,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 23.63330078125
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1228,
+        "loadBlockingMs": 395,
+        "loadJankMs": 570,
+        "loadMaxTaskMs": 185,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.3984375
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1258,
+        "loadBlockingMs": 343,
+        "loadJankMs": 467,
+        "loadMaxTaskMs": 190,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.6923828125
+      }
+    ]
+  },
+  {
+    "scenario": "start-view/phone",
+    "limit": 100,
+    "mode": "diocese",
+    "aggs": 6,
+    "pins": 0,
+    "markers": 6,
+    "settleMs": 1276,
+    "loadBlockingMs": 359,
+    "loadJankMs": 700,
+    "loadMaxTaskMs": 189,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "11.2",
+    "requestedBounds": "48.7308,2.4692,49.0487,2.2014",
+    "samples": [
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 0,
+        "settleMs": 4373,
+        "loadBlockingMs": 2878,
+        "loadJankMs": 4018,
+        "loadMaxTaskMs": 1141,
+        "panBlockingMs": 1563,
+        "panJankMs": 2751,
+        "panMaxTaskMs": 494,
+        "load": 11.2158203125
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1215,
+        "loadBlockingMs": 358,
+        "loadJankMs": 570,
+        "loadMaxTaskMs": 189,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.3193359375
+      },
+      {
+        "aggs": 6,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 6,
+        "settleMs": 1276,
+        "loadBlockingMs": 359,
+        "loadJankMs": 700,
+        "loadMaxTaskMs": 186,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.83203125
+      }
+    ]
+  },
+  {
+    "scenario": "start-view/phone",
+    "limit": 150,
+    "mode": "municipality",
+    "aggs": 94,
+    "pins": 28,
+    "markers": 122,
+    "settleMs": 1375,
+    "loadBlockingMs": 360,
+    "loadJankMs": 582,
+    "loadMaxTaskMs": 187,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "20.5",
+    "requestedBounds": "48.7308,2.4692,49.0487,2.2014",
+    "samples": [
+      {
+        "aggs": 94,
+        "pins": 28,
+        "mode": "municipality",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 122,
+        "settleMs": 1416,
+        "loadBlockingMs": 354,
+        "loadJankMs": 501,
+        "loadMaxTaskMs": 186,
+        "panBlockingMs": 6,
+        "panJankMs": 0,
+        "panMaxTaskMs": 56,
+        "load": 20.4609375
+      },
+      {
+        "aggs": 94,
+        "pins": 28,
+        "mode": "municipality",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 122,
+        "settleMs": 1375,
+        "loadBlockingMs": 360,
+        "loadJankMs": 582,
+        "loadMaxTaskMs": 187,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.7607421875
+      },
+      {
+        "aggs": 94,
+        "pins": 28,
+        "mode": "municipality",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 122,
+        "settleMs": 1341,
+        "loadBlockingMs": 381,
+        "loadJankMs": 613,
+        "loadMaxTaskMs": 201,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.90380859375
+      }
+    ]
+  },
+  {
+    "scenario": "start-view/phone",
+    "limit": 200,
+    "mode": "municipality",
+    "aggs": 94,
+    "pins": 28,
+    "markers": 122,
+    "settleMs": 1615,
+    "loadBlockingMs": 439,
+    "loadJankMs": 665,
+    "loadMaxTaskMs": 219,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "13.0",
+    "requestedBounds": "48.7308,2.4692,49.0487,2.2014",
+    "samples": [
+      {
+        "aggs": 94,
+        "pins": 28,
+        "mode": "municipality",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 0,
+        "settleMs": 3396,
+        "loadBlockingMs": 2547,
+        "loadJankMs": 3234,
+        "loadMaxTaskMs": 1094,
+        "panBlockingMs": 10446,
+        "panJankMs": 11846,
+        "panMaxTaskMs": 365,
+        "load": 13.03466796875
+      },
+      {
+        "aggs": 94,
+        "pins": 28,
+        "mode": "municipality",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 122,
+        "settleMs": 1615,
+        "loadBlockingMs": 423,
+        "loadJankMs": 654,
+        "loadMaxTaskMs": 213,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.60693359375
+      },
+      {
+        "aggs": 94,
+        "pins": 28,
+        "mode": "municipality",
+        "bounds": [
+          "48.7308",
+          "2.4692",
+          "49.0487",
+          "2.2014"
+        ],
+        "markers": 122,
+        "settleMs": 1584,
+        "loadBlockingMs": 439,
+        "loadJankMs": 665,
+        "loadMaxTaskMs": 219,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.77001953125
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "limit": 40,
+    "mode": "diocese",
+    "aggs": 4,
+    "pins": 1,
+    "markers": 5,
+    "settleMs": 1704,
+    "loadBlockingMs": 366,
+    "loadJankMs": 703,
+    "loadMaxTaskMs": 192,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "17.2",
+    "requestedBounds": "48.7612,2.4191,48.9518,2.2853",
+    "samples": [
+      {
+        "aggs": 4,
+        "pins": 1,
+        "mode": "diocese",
+        "bounds": [
+          "48.7612",
+          "2.4191",
+          "48.9518",
+          "2.2853"
+        ],
+        "markers": 0,
+        "settleMs": 4929,
+        "loadBlockingMs": 2973,
+        "loadJankMs": 4315,
+        "loadMaxTaskMs": 931,
+        "panBlockingMs": 8707,
+        "panJankMs": 8072,
+        "panMaxTaskMs": 638,
+        "load": 17.16015625
+      },
+      {
+        "aggs": 4,
+        "pins": 1,
+        "mode": "diocese",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 5,
+        "settleMs": 1704,
+        "loadBlockingMs": 354,
+        "loadJankMs": 682,
+        "loadMaxTaskMs": 185,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.087890625
+      },
+      {
+        "aggs": 4,
+        "pins": 1,
+        "mode": "diocese",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 5,
+        "settleMs": 1269,
+        "loadBlockingMs": 366,
+        "loadJankMs": 703,
+        "loadMaxTaskMs": 192,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.2421875
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "limit": 60,
+    "mode": "municipality",
+    "aggs": 37,
+    "pins": 16,
+    "markers": 53,
+    "settleMs": 1667,
+    "loadBlockingMs": 370,
+    "loadJankMs": 585,
+    "loadMaxTaskMs": 189,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "15.1",
+    "requestedBounds": "48.7928,2.4191,48.9518,2.2852",
+    "samples": [
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1667,
+        "loadBlockingMs": 370,
+        "loadJankMs": 585,
+        "loadMaxTaskMs": 184,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 15.078125
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1724,
+        "loadBlockingMs": 385,
+        "loadJankMs": 598,
+        "loadMaxTaskMs": 189,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.9208984375
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1636,
+        "loadBlockingMs": 358,
+        "loadJankMs": 580,
+        "loadMaxTaskMs": 190,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.16943359375
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "limit": 80,
+    "mode": "municipality",
+    "aggs": 44,
+    "pins": 20,
+    "markers": 53,
+    "settleMs": 2345,
+    "loadBlockingMs": 373,
+    "loadJankMs": 700,
+    "loadMaxTaskMs": 195,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "11.1",
+    "requestedBounds": "48.7612,2.4191,48.9518,2.2853",
+    "samples": [
+      {
+        "aggs": 44,
+        "pins": 20,
+        "mode": "municipality",
+        "bounds": [
+          "48.7612",
+          "2.4191",
+          "48.9518",
+          "2.2853"
+        ],
+        "markers": 0,
+        "settleMs": 4210,
+        "loadBlockingMs": 2246,
+        "loadJankMs": 3266,
+        "loadMaxTaskMs": 916,
+        "panBlockingMs": 11185,
+        "panJankMs": 11308,
+        "panMaxTaskMs": 743,
+        "load": 11.1240234375
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1604,
+        "loadBlockingMs": 373,
+        "loadJankMs": 684,
+        "loadMaxTaskMs": 195,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 4.42529296875
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 2345,
+        "loadBlockingMs": 363,
+        "loadJankMs": 700,
+        "loadMaxTaskMs": 182,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.51220703125
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "limit": 100,
+    "mode": "municipality",
+    "aggs": 37,
+    "pins": 16,
+    "markers": 53,
+    "settleMs": 1724,
+    "loadBlockingMs": 377,
+    "loadJankMs": 634,
+    "loadMaxTaskMs": 190,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "8.9",
+    "requestedBounds": "48.7928,2.4191,48.9518,2.2852",
+    "samples": [
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1724,
+        "loadBlockingMs": 417,
+        "loadJankMs": 634,
+        "loadMaxTaskMs": 196,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 8.87890625
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1901,
+        "loadBlockingMs": 377,
+        "loadJankMs": 685,
+        "loadMaxTaskMs": 190,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.3046875
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1566,
+        "loadBlockingMs": 336,
+        "loadJankMs": 466,
+        "loadMaxTaskMs": 184,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.28271484375
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "limit": 150,
+    "mode": "municipality",
+    "aggs": 44,
+    "pins": 20,
+    "markers": 53,
+    "settleMs": 2103,
+    "loadBlockingMs": 444,
+    "loadJankMs": 715,
+    "loadMaxTaskMs": 210,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "13.8",
+    "requestedBounds": "48.7612,2.4191,48.9518,2.2853",
+    "samples": [
+      {
+        "aggs": 44,
+        "pins": 20,
+        "mode": "municipality",
+        "bounds": [
+          "48.7612",
+          "2.4191",
+          "48.9518",
+          "2.2853"
+        ],
+        "markers": 0,
+        "settleMs": 4268,
+        "loadBlockingMs": 2798,
+        "loadJankMs": 4100,
+        "loadMaxTaskMs": 831,
+        "panBlockingMs": 9670,
+        "panJankMs": 8991,
+        "panMaxTaskMs": 627,
+        "load": 13.75634765625
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1661,
+        "loadBlockingMs": 387,
+        "loadJankMs": 715,
+        "loadMaxTaskMs": 197,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 4.95361328125
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 2103,
+        "loadBlockingMs": 444,
+        "loadJankMs": 650,
+        "loadMaxTaskMs": 210,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.8876953125
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "limit": 200,
+    "mode": "municipality",
+    "aggs": 37,
+    "pins": 16,
+    "markers": 53,
+    "settleMs": 1794,
+    "loadBlockingMs": 406,
+    "loadJankMs": 699,
+    "loadMaxTaskMs": 203,
+    "panBlockingMs": 268,
+    "panJankMs": 535,
+    "panMaxTaskMs": 140,
+    "maxLoadAvg": "12.5",
+    "requestedBounds": "48.7928,2.4191,48.9518,2.2852",
+    "samples": [
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1794,
+        "loadBlockingMs": 406,
+        "loadJankMs": 699,
+        "loadMaxTaskMs": 203,
+        "panBlockingMs": 268,
+        "panJankMs": 433,
+        "panMaxTaskMs": 140,
+        "load": 12.5498046875
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 3439,
+        "loadBlockingMs": 406,
+        "loadJankMs": 735,
+        "loadMaxTaskMs": 207,
+        "panBlockingMs": 325,
+        "panJankMs": 600,
+        "panMaxTaskMs": 155,
+        "load": 7.5986328125
+      },
+      {
+        "aggs": 37,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "48.7928",
+          "2.4191",
+          "48.9518",
+          "2.2852"
+        ],
+        "markers": 53,
+        "settleMs": 1676,
+        "loadBlockingMs": 367,
+        "loadJankMs": 683,
+        "loadMaxTaskMs": 185,
+        "panBlockingMs": 244,
+        "panJankMs": 535,
+        "panMaxTaskMs": 136,
+        "load": 1.4892578125
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "limit": 40,
+    "mode": "municipality",
+    "aggs": 19,
+    "pins": 5,
+    "markers": 20,
+    "settleMs": 1923,
+    "loadBlockingMs": 377,
+    "loadJankMs": 599,
+    "loadMaxTaskMs": 186,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "24.3",
+    "requestedBounds": "48.8089,2.3857,48.9042,2.3187",
+    "samples": [
+      {
+        "aggs": 19,
+        "pins": 5,
+        "mode": "municipality",
+        "bounds": [
+          "48.8089",
+          "2.3857",
+          "48.9042",
+          "2.3187"
+        ],
+        "markers": 0,
+        "settleMs": 4297,
+        "loadBlockingMs": 2403,
+        "loadJankMs": 3432,
+        "loadMaxTaskMs": 815,
+        "panBlockingMs": 9242,
+        "panJankMs": 11839,
+        "panMaxTaskMs": 958,
+        "load": 24.3056640625
+      },
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1567,
+        "loadBlockingMs": 377,
+        "loadJankMs": 583,
+        "loadMaxTaskMs": 186,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.10888671875
+      },
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1923,
+        "loadBlockingMs": 364,
+        "loadJankMs": 599,
+        "loadMaxTaskMs": 186,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.68408203125
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "limit": 60,
+    "mode": "municipality",
+    "aggs": 17,
+    "pins": 3,
+    "markers": 20,
+    "settleMs": 1671,
+    "loadBlockingMs": 375,
+    "loadJankMs": 683,
+    "loadMaxTaskMs": 188,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "10.0",
+    "requestedBounds": "48.8247,2.3857,48.9042,2.3188",
+    "samples": [
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1671,
+        "loadBlockingMs": 395,
+        "loadJankMs": 619,
+        "loadMaxTaskMs": 188,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 9.98681640625
+      },
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1731,
+        "loadBlockingMs": 375,
+        "loadJankMs": 701,
+        "loadMaxTaskMs": 188,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.36376953125
+      },
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1589,
+        "loadBlockingMs": 354,
+        "loadJankMs": 683,
+        "loadMaxTaskMs": 187,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.28076171875
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "limit": 80,
+    "mode": "municipality",
+    "aggs": 19,
+    "pins": 5,
+    "markers": 20,
+    "settleMs": 1669,
+    "loadBlockingMs": 427,
+    "loadJankMs": 648,
+    "loadMaxTaskMs": 193,
+    "panBlockingMs": 23,
+    "panJankMs": 0,
+    "panMaxTaskMs": 73,
+    "maxLoadAvg": "14.3",
+    "requestedBounds": "48.8089,2.3857,48.9042,2.3187",
+    "samples": [
+      {
+        "aggs": 19,
+        "pins": 5,
+        "mode": "municipality",
+        "bounds": [
+          "48.8089",
+          "2.3857",
+          "48.9042",
+          "2.3187"
+        ],
+        "markers": 0,
+        "settleMs": 4296,
+        "loadBlockingMs": 2579,
+        "loadJankMs": 3884,
+        "loadMaxTaskMs": 808,
+        "panBlockingMs": 6073,
+        "panJankMs": 8056,
+        "panMaxTaskMs": 581,
+        "load": 14.2685546875
+      },
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1669,
+        "loadBlockingMs": 427,
+        "loadJankMs": 631,
+        "loadMaxTaskMs": 193,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.3857421875
+      },
+      {
+        "aggs": 17,
+        "pins": 3,
+        "mode": "municipality",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 20,
+        "settleMs": 1458,
+        "loadBlockingMs": 343,
+        "loadJankMs": 648,
+        "loadMaxTaskMs": 182,
+        "panBlockingMs": 23,
+        "panJankMs": 0,
+        "panMaxTaskMs": 73,
+        "load": 1.44384765625
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "limit": 100,
+    "mode": "pins",
+    "aggs": 0,
+    "pins": 99,
+    "markers": 90,
+    "settleMs": 1835,
+    "loadBlockingMs": 435,
+    "loadJankMs": 613,
+    "loadMaxTaskMs": 192,
+    "panBlockingMs": 66,
+    "panJankMs": 117,
+    "panMaxTaskMs": 76,
+    "maxLoadAvg": "24.3",
+    "requestedBounds": "48.8089,2.3857,48.9042,2.3187",
+    "samples": [
+      {
+        "aggs": 0,
+        "pins": 99,
+        "mode": "pins",
+        "bounds": [
+          "48.8089",
+          "2.3857",
+          "48.9042",
+          "2.3187"
+        ],
+        "markers": 0,
+        "settleMs": 4236,
+        "loadBlockingMs": 3092,
+        "loadJankMs": 4617,
+        "loadMaxTaskMs": 870,
+        "panBlockingMs": 11014,
+        "panJankMs": 14775,
+        "panMaxTaskMs": 706,
+        "load": 24.302734375
+      },
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 1641,
+        "loadBlockingMs": 435,
+        "loadJankMs": 613,
+        "loadMaxTaskMs": 192,
+        "panBlockingMs": 66,
+        "panJankMs": 117,
+        "panMaxTaskMs": 76,
+        "load": 2.09375
+      },
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 1835,
+        "loadBlockingMs": 400,
+        "loadJankMs": 567,
+        "loadMaxTaskMs": 183,
+        "panBlockingMs": 42,
+        "panJankMs": 0,
+        "panMaxTaskMs": 73,
+        "load": 1.3125
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "limit": 150,
+    "mode": "pins",
+    "aggs": 0,
+    "pins": 99,
+    "markers": 90,
+    "settleMs": 2398,
+    "loadBlockingMs": 438,
+    "loadJankMs": 714,
+    "loadMaxTaskMs": 195,
+    "panBlockingMs": 61,
+    "panJankMs": 117,
+    "panMaxTaskMs": 74,
+    "maxLoadAvg": "12.5",
+    "requestedBounds": "48.8089,2.3857,48.9042,2.3187",
+    "samples": [
+      {
+        "aggs": 0,
+        "pins": 99,
+        "mode": "pins",
+        "bounds": [
+          "48.8089",
+          "2.3857",
+          "48.9042",
+          "2.3187"
+        ],
+        "markers": 99,
+        "settleMs": 7872,
+        "loadBlockingMs": 5097,
+        "loadJankMs": 6883,
+        "loadMaxTaskMs": 1425,
+        "panBlockingMs": 9578,
+        "panJankMs": 12439,
+        "panMaxTaskMs": 631,
+        "load": 12.494140625
+      },
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 2398,
+        "loadBlockingMs": 438,
+        "loadJankMs": 595,
+        "loadMaxTaskMs": 192,
+        "panBlockingMs": 50,
+        "panJankMs": 117,
+        "panMaxTaskMs": 74,
+        "load": 2.12158203125
+      },
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 1591,
+        "loadBlockingMs": 438,
+        "loadJankMs": 714,
+        "loadMaxTaskMs": 195,
+        "panBlockingMs": 61,
+        "panJankMs": 117,
+        "panMaxTaskMs": 74,
+        "load": 1.33349609375
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "limit": 200,
+    "mode": "pins",
+    "aggs": 0,
+    "pins": 90,
+    "markers": 90,
+    "settleMs": 1857,
+    "loadBlockingMs": 448,
+    "loadJankMs": 819,
+    "loadMaxTaskMs": 193,
+    "panBlockingMs": 58,
+    "panJankMs": 117,
+    "panMaxTaskMs": 76,
+    "maxLoadAvg": "9.8",
+    "requestedBounds": "48.8247,2.3857,48.9042,2.3188",
+    "samples": [
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 2292,
+        "loadBlockingMs": 448,
+        "loadJankMs": 734,
+        "loadMaxTaskMs": 193,
+        "panBlockingMs": 58,
+        "panJankMs": 117,
+        "panMaxTaskMs": 76,
+        "load": 9.76123046875
+      },
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 1857,
+        "loadBlockingMs": 480,
+        "loadJankMs": 852,
+        "loadMaxTaskMs": 208,
+        "panBlockingMs": 92,
+        "panJankMs": 134,
+        "panMaxTaskMs": 85,
+        "load": 2.63818359375
+      },
+      {
+        "aggs": 0,
+        "pins": 90,
+        "mode": "pins",
+        "bounds": [
+          "48.8247",
+          "2.3857",
+          "48.9042",
+          "2.3188"
+        ],
+        "markers": 90,
+        "settleMs": 1681,
+        "loadBlockingMs": 413,
+        "loadJankMs": 819,
+        "loadMaxTaskMs": 187,
+        "panBlockingMs": 56,
+        "panJankMs": 0,
+        "panMaxTaskMs": 72,
+        "load": 1.33447265625
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "limit": 40,
+    "mode": "diocese",
+    "aggs": 1,
+    "pins": 0,
+    "markers": 37,
+    "settleMs": 1646,
+    "loadBlockingMs": 370,
+    "loadJankMs": 605,
+    "loadMaxTaskMs": 198,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "13.4",
+    "requestedBounds": "45.6628,4.9026,45.8650,4.7688",
+    "samples": [
+      {
+        "aggs": 1,
+        "pins": 0,
+        "mode": "diocese",
+        "bounds": [
+          "45.6628",
+          "4.9026",
+          "45.8650",
+          "4.7688"
+        ],
+        "markers": 0,
+        "settleMs": 3934,
+        "loadBlockingMs": 2291,
+        "loadJankMs": 3335,
+        "loadMaxTaskMs": 918,
+        "panBlockingMs": 5371,
+        "panJankMs": 5518,
+        "panMaxTaskMs": 575,
+        "load": 13.42578125
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1646,
+        "loadBlockingMs": 370,
+        "loadJankMs": 605,
+        "loadMaxTaskMs": 198,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.865234375
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1634,
+        "loadBlockingMs": 362,
+        "loadJankMs": 483,
+        "loadMaxTaskMs": 188,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.48046875
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "limit": 60,
+    "mode": "municipality",
+    "aggs": 22,
+    "pins": 15,
+    "markers": 37,
+    "settleMs": 1352,
+    "loadBlockingMs": 342,
+    "loadJankMs": 464,
+    "loadMaxTaskMs": 184,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "10.4",
+    "requestedBounds": "45.6963,4.9026,45.8649,4.7688",
+    "samples": [
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1316,
+        "loadBlockingMs": 351,
+        "loadJankMs": 464,
+        "loadMaxTaskMs": 184,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 10.4423828125
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1352,
+        "loadBlockingMs": 342,
+        "loadJankMs": 467,
+        "loadMaxTaskMs": 187,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.99365234375
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1677,
+        "loadBlockingMs": 336,
+        "loadJankMs": 452,
+        "loadMaxTaskMs": 183,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.43017578125
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "limit": 80,
+    "mode": "municipality",
+    "aggs": 22,
+    "pins": 15,
+    "markers": 37,
+    "settleMs": 1615,
+    "loadBlockingMs": 359,
+    "loadJankMs": 482,
+    "loadMaxTaskMs": 191,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "17.1",
+    "requestedBounds": "45.6963,4.9026,45.8649,4.7688",
+    "samples": [
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1677,
+        "loadBlockingMs": 351,
+        "loadJankMs": 482,
+        "loadMaxTaskMs": 191,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 17.09130859375
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1569,
+        "loadBlockingMs": 361,
+        "loadJankMs": 498,
+        "loadMaxTaskMs": 193,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 2.44921875
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1615,
+        "loadBlockingMs": 359,
+        "loadJankMs": 467,
+        "loadMaxTaskMs": 187,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.525390625
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "limit": 100,
+    "mode": "municipality",
+    "aggs": 25,
+    "pins": 16,
+    "markers": 37,
+    "settleMs": 1799,
+    "loadBlockingMs": 380,
+    "loadJankMs": 630,
+    "loadMaxTaskMs": 201,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "21.2",
+    "requestedBounds": "45.6628,4.9026,45.8650,4.7688",
+    "samples": [
+      {
+        "aggs": 25,
+        "pins": 16,
+        "mode": "municipality",
+        "bounds": [
+          "45.6628",
+          "4.9026",
+          "45.8650",
+          "4.7688"
+        ],
+        "markers": 0,
+        "settleMs": 4111,
+        "loadBlockingMs": 2515,
+        "loadJankMs": 3684,
+        "loadMaxTaskMs": 834,
+        "panBlockingMs": 8874,
+        "panJankMs": 11603,
+        "panMaxTaskMs": 628,
+        "load": 21.1533203125
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1799,
+        "loadBlockingMs": 380,
+        "loadJankMs": 630,
+        "loadMaxTaskMs": 201,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 6.51123046875
+      },
+      {
+        "aggs": 22,
+        "pins": 15,
+        "mode": "municipality",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 37,
+        "settleMs": 1667,
+        "loadBlockingMs": 316,
+        "loadJankMs": 448,
+        "loadMaxTaskMs": 182,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.1630859375
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "limit": 150,
+    "mode": "pins",
+    "aggs": 0,
+    "pins": 126,
+    "markers": 126,
+    "settleMs": 1812,
+    "loadBlockingMs": 358,
+    "loadJankMs": 468,
+    "loadMaxTaskMs": 185,
+    "panBlockingMs": 0,
+    "panJankMs": 0,
+    "panMaxTaskMs": 0,
+    "maxLoadAvg": "8.1",
+    "requestedBounds": "45.6963,4.9026,45.8649,4.7688",
+    "samples": [
+      {
+        "aggs": 0,
+        "pins": 126,
+        "mode": "pins",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 126,
+        "settleMs": 1836,
+        "loadBlockingMs": 388,
+        "loadJankMs": 468,
+        "loadMaxTaskMs": 198,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 8.142578125
+      },
+      {
+        "aggs": 0,
+        "pins": 126,
+        "mode": "pins",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 126,
+        "settleMs": 1812,
+        "loadBlockingMs": 358,
+        "loadJankMs": 437,
+        "loadMaxTaskMs": 184,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.43798828125
+      },
+      {
+        "aggs": 0,
+        "pins": 126,
+        "mode": "pins",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 126,
+        "settleMs": 1739,
+        "loadBlockingMs": 350,
+        "loadJankMs": 468,
+        "loadMaxTaskMs": 185,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.052734375
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "limit": 200,
+    "mode": "pins",
+    "aggs": 0,
+    "pins": 134,
+    "markers": 126,
+    "settleMs": 1653,
+    "loadBlockingMs": 372,
+    "loadJankMs": 583,
+    "loadMaxTaskMs": 195,
+    "panBlockingMs": 4,
+    "panJankMs": 0,
+    "panMaxTaskMs": 54,
+    "maxLoadAvg": "21.1",
+    "requestedBounds": "45.6628,4.9026,45.8650,4.7688",
+    "samples": [
+      {
+        "aggs": 0,
+        "pins": 134,
+        "mode": "pins",
+        "bounds": [
+          "45.6628",
+          "4.9026",
+          "45.8650",
+          "4.7688"
+        ],
+        "markers": 0,
+        "settleMs": 4168,
+        "loadBlockingMs": 3259,
+        "loadJankMs": 4335,
+        "loadMaxTaskMs": 928,
+        "panBlockingMs": 10136,
+        "panJankMs": 12941,
+        "panMaxTaskMs": 454,
+        "load": 21.14013671875
+      },
+      {
+        "aggs": 0,
+        "pins": 126,
+        "mode": "pins",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 126,
+        "settleMs": 1653,
+        "loadBlockingMs": 372,
+        "loadJankMs": 484,
+        "loadMaxTaskMs": 195,
+        "panBlockingMs": 4,
+        "panJankMs": 0,
+        "panMaxTaskMs": 54,
+        "load": 3.666015625
+      },
+      {
+        "aggs": 0,
+        "pins": 126,
+        "mode": "pins",
+        "bounds": [
+          "45.6963",
+          "4.9026",
+          "45.8649",
+          "4.7688"
+        ],
+        "markers": 126,
+        "settleMs": 1433,
+        "loadBlockingMs": 344,
+        "loadJankMs": 583,
+        "loadMaxTaskMs": 186,
+        "panBlockingMs": 0,
+        "panJankMs": 0,
+        "panMaxTaskMs": 0,
+        "load": 1.28271484375
+      }
+    ]
+  }
+]

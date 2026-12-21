@@ -1,0 +1,1394 @@
+[
+  {
+    "scenario": "start-view/phone",
+    "churches": 470,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 6,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 6,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "municipality",
+        "elements": 143,
+        "pins": 34,
+        "overlap": 47
+      },
+      {
+        "mode": "municipality",
+        "elements": 143,
+        "pins": 34,
+        "overlap": 47
+      },
+      {
+        "mode": "municipality",
+        "elements": 143,
+        "pins": 34,
+        "overlap": 47
+      },
+      {
+        "mode": "grid",
+        "elements": 128,
+        "pins": 36,
+        "overlap": 21
+      },
+      {
+        "mode": "grid",
+        "elements": 83,
+        "pins": 19,
+        "overlap": 5
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z10/phone",
+    "churches": 970,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 9,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 9,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 9,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 9,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 9,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "grid",
+        "elements": 151,
+        "pins": 20,
+        "overlap": 18
+      },
+      {
+        "mode": "grid",
+        "elements": 88,
+        "pins": 6,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z11/phone",
+    "churches": 474,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 6,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 6,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "municipality",
+        "elements": 145,
+        "pins": 36,
+        "overlap": 50
+      },
+      {
+        "mode": "municipality",
+        "elements": 145,
+        "pins": 36,
+        "overlap": 50
+      },
+      {
+        "mode": "municipality",
+        "elements": 145,
+        "pins": 36,
+        "overlap": 50
+      },
+      {
+        "mode": "grid",
+        "elements": 125,
+        "pins": 29,
+        "overlap": 22
+      },
+      {
+        "mode": "grid",
+        "elements": 80,
+        "pins": 10,
+        "overlap": 5
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z12/phone",
+    "churches": 229,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 5,
+        "pins": 1,
+        "overlap": 0
+      },
+      {
+        "mode": "municipality",
+        "elements": 64,
+        "pins": 20,
+        "overlap": 19
+      },
+      {
+        "mode": "municipality",
+        "elements": 64,
+        "pins": 20,
+        "overlap": 19
+      },
+      {
+        "mode": "municipality",
+        "elements": 64,
+        "pins": 20,
+        "overlap": 19
+      },
+      {
+        "mode": "municipality",
+        "elements": 64,
+        "pins": 20,
+        "overlap": 19
+      },
+      {
+        "mode": "grid",
+        "elements": 119,
+        "pins": 59,
+        "overlap": 22
+      },
+      {
+        "mode": "grid",
+        "elements": 72,
+        "pins": 17,
+        "overlap": 3
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z13/phone",
+    "churches": 99,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 24,
+        "pins": 5,
+        "overlap": 0
+      },
+      {
+        "mode": "pins",
+        "elements": 99,
+        "pins": 99,
+        "overlap": 43
+      },
+      {
+        "mode": "pins",
+        "elements": 99,
+        "pins": 99,
+        "overlap": 43
+      },
+      {
+        "mode": "pins",
+        "elements": 99,
+        "pins": 99,
+        "overlap": 43
+      },
+      {
+        "mode": "pins",
+        "elements": 99,
+        "pins": 99,
+        "overlap": 43
+      },
+      {
+        "mode": "grid",
+        "elements": 78,
+        "pins": 65,
+        "overlap": 27
+      },
+      {
+        "mode": "grid",
+        "elements": 57,
+        "pins": 29,
+        "overlap": 7
+      }
+    ]
+  },
+  {
+    "scenario": "paris/z14/phone",
+    "churches": 31,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 31,
+        "pins": 31,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 31,
+        "pins": 31,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 31,
+        "pins": 31,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 31,
+        "pins": 31,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 31,
+        "pins": 31,
+        "overlap": 10
+      },
+      {
+        "mode": "grid",
+        "elements": 29,
+        "pins": 27,
+        "overlap": 0
+      },
+      {
+        "mode": "grid",
+        "elements": 27,
+        "pins": 24,
+        "overlap": 7
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z11/phone",
+    "churches": 224,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 2,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "diocese",
+        "elements": 2,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "municipality",
+        "elements": 106,
+        "pins": 68,
+        "overlap": 28
+      },
+      {
+        "mode": "municipality",
+        "elements": 106,
+        "pins": 68,
+        "overlap": 28
+      },
+      {
+        "mode": "parish",
+        "elements": 82,
+        "pins": 31,
+        "overlap": 59
+      },
+      {
+        "mode": "grid",
+        "elements": 90,
+        "pins": 42,
+        "overlap": 9
+      },
+      {
+        "mode": "grid",
+        "elements": 73,
+        "pins": 36,
+        "overlap": 8
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z12/phone",
+    "churches": 134,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 1,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "municipality",
+        "elements": 41,
+        "pins": 16,
+        "overlap": 5
+      },
+      {
+        "mode": "pins",
+        "elements": 134,
+        "pins": 134,
+        "overlap": 53
+      },
+      {
+        "mode": "municipality",
+        "elements": 41,
+        "pins": 16,
+        "overlap": 5
+      },
+      {
+        "mode": "municipality",
+        "elements": 41,
+        "pins": 16,
+        "overlap": 5
+      },
+      {
+        "mode": "grid",
+        "elements": 71,
+        "pins": 40,
+        "overlap": 8
+      },
+      {
+        "mode": "grid",
+        "elements": 60,
+        "pins": 31,
+        "overlap": 10
+      }
+    ]
+  },
+  {
+    "scenario": "lyon/z13/phone",
+    "churches": 68,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 16,
+        "pins": 5,
+        "overlap": 13
+      },
+      {
+        "mode": "pins",
+        "elements": 68,
+        "pins": 68,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 68,
+        "pins": 68,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 68,
+        "pins": 68,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 68,
+        "pins": 68,
+        "overlap": 47
+      },
+      {
+        "mode": "grid",
+        "elements": 47,
+        "pins": 31,
+        "overlap": 19
+      },
+      {
+        "mode": "grid",
+        "elements": 39,
+        "pins": 22,
+        "overlap": 5
+      }
+    ]
+  },
+  {
+    "scenario": "marseille/z11/phone",
+    "churches": 78,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 30,
+        "pins": 13,
+        "overlap": 23
+      },
+      {
+        "mode": "pins",
+        "elements": 78,
+        "pins": 78,
+        "overlap": 64
+      },
+      {
+        "mode": "pins",
+        "elements": 78,
+        "pins": 78,
+        "overlap": 64
+      },
+      {
+        "mode": "pins",
+        "elements": 78,
+        "pins": 78,
+        "overlap": 64
+      },
+      {
+        "mode": "pins",
+        "elements": 78,
+        "pins": 78,
+        "overlap": 64
+      },
+      {
+        "mode": "grid",
+        "elements": 37,
+        "pins": 22,
+        "overlap": 22
+      },
+      {
+        "mode": "grid",
+        "elements": 29,
+        "pins": 14,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "marseille/z12/phone",
+    "churches": 49,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 15,
+        "pins": 4,
+        "overlap": 27
+      },
+      {
+        "mode": "pins",
+        "elements": 49,
+        "pins": 49,
+        "overlap": 39
+      },
+      {
+        "mode": "pins",
+        "elements": 49,
+        "pins": 49,
+        "overlap": 39
+      },
+      {
+        "mode": "pins",
+        "elements": 49,
+        "pins": 49,
+        "overlap": 39
+      },
+      {
+        "mode": "pins",
+        "elements": 49,
+        "pins": 49,
+        "overlap": 39
+      },
+      {
+        "mode": "grid",
+        "elements": 28,
+        "pins": 16,
+        "overlap": 0
+      },
+      {
+        "mode": "grid",
+        "elements": 24,
+        "pins": 12,
+        "overlap": 8
+      }
+    ]
+  },
+  {
+    "scenario": "marseille/z13/phone",
+    "churches": 28,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 28,
+        "pins": 28,
+        "overlap": 36
+      },
+      {
+        "mode": "pins",
+        "elements": 28,
+        "pins": 28,
+        "overlap": 36
+      },
+      {
+        "mode": "pins",
+        "elements": 28,
+        "pins": 28,
+        "overlap": 36
+      },
+      {
+        "mode": "pins",
+        "elements": 28,
+        "pins": 28,
+        "overlap": 36
+      },
+      {
+        "mode": "pins",
+        "elements": 28,
+        "pins": 28,
+        "overlap": 36
+      },
+      {
+        "mode": "grid",
+        "elements": 20,
+        "pins": 15,
+        "overlap": 10
+      },
+      {
+        "mode": "grid",
+        "elements": 18,
+        "pins": 11,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "lille/z11/phone",
+    "churches": 169,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 3,
+        "pins": 1,
+        "overlap": 0
+      },
+      {
+        "mode": "parish",
+        "elements": 60,
+        "pins": 14,
+        "overlap": 43
+      },
+      {
+        "mode": "parish",
+        "elements": 60,
+        "pins": 14,
+        "overlap": 43
+      },
+      {
+        "mode": "parish",
+        "elements": 60,
+        "pins": 14,
+        "overlap": 43
+      },
+      {
+        "mode": "parish",
+        "elements": 60,
+        "pins": 14,
+        "overlap": 43
+      },
+      {
+        "mode": "grid",
+        "elements": 87,
+        "pins": 48,
+        "overlap": 7
+      },
+      {
+        "mode": "grid",
+        "elements": 62,
+        "pins": 19,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "lille/z12/phone",
+    "churches": 71,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 26,
+        "pins": 11,
+        "overlap": 8
+      },
+      {
+        "mode": "pins",
+        "elements": 71,
+        "pins": 71,
+        "overlap": 30
+      },
+      {
+        "mode": "pins",
+        "elements": 71,
+        "pins": 71,
+        "overlap": 30
+      },
+      {
+        "mode": "pins",
+        "elements": 71,
+        "pins": 71,
+        "overlap": 30
+      },
+      {
+        "mode": "pins",
+        "elements": 71,
+        "pins": 71,
+        "overlap": 30
+      },
+      {
+        "mode": "grid",
+        "elements": 52,
+        "pins": 37,
+        "overlap": 8
+      },
+      {
+        "mode": "grid",
+        "elements": 38,
+        "pins": 20,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "lille/z13/phone",
+    "churches": 42,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 13,
+        "pins": 6,
+        "overlap": 0
+      },
+      {
+        "mode": "pins",
+        "elements": 42,
+        "pins": 42,
+        "overlap": 17
+      },
+      {
+        "mode": "pins",
+        "elements": 42,
+        "pins": 42,
+        "overlap": 17
+      },
+      {
+        "mode": "pins",
+        "elements": 42,
+        "pins": 42,
+        "overlap": 17
+      },
+      {
+        "mode": "pins",
+        "elements": 42,
+        "pins": 42,
+        "overlap": 17
+      },
+      {
+        "mode": "grid",
+        "elements": 40,
+        "pins": 38,
+        "overlap": 15
+      },
+      {
+        "mode": "grid",
+        "elements": 37,
+        "pins": 32,
+        "overlap": 11
+      }
+    ]
+  },
+  {
+    "scenario": "nantes/z11/phone",
+    "churches": 83,
+    "results": [
+      {
+        "mode": "parish",
+        "elements": 31,
+        "pins": 5,
+        "overlap": 29
+      },
+      {
+        "mode": "pins",
+        "elements": 83,
+        "pins": 83,
+        "overlap": 57
+      },
+      {
+        "mode": "pins",
+        "elements": 83,
+        "pins": 83,
+        "overlap": 57
+      },
+      {
+        "mode": "pins",
+        "elements": 83,
+        "pins": 83,
+        "overlap": 57
+      },
+      {
+        "mode": "pins",
+        "elements": 83,
+        "pins": 83,
+        "overlap": 57
+      },
+      {
+        "mode": "grid",
+        "elements": 45,
+        "pins": 29,
+        "overlap": 13
+      },
+      {
+        "mode": "grid",
+        "elements": 37,
+        "pins": 24,
+        "overlap": 5
+      }
+    ]
+  },
+  {
+    "scenario": "nantes/z12/phone",
+    "churches": 58,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 27,
+        "pins": 16,
+        "overlap": 7
+      },
+      {
+        "mode": "pins",
+        "elements": 58,
+        "pins": 58,
+        "overlap": 31
+      },
+      {
+        "mode": "pins",
+        "elements": 58,
+        "pins": 58,
+        "overlap": 31
+      },
+      {
+        "mode": "pins",
+        "elements": 58,
+        "pins": 58,
+        "overlap": 31
+      },
+      {
+        "mode": "pins",
+        "elements": 58,
+        "pins": 58,
+        "overlap": 31
+      },
+      {
+        "mode": "grid",
+        "elements": 43,
+        "pins": 35,
+        "overlap": 0
+      },
+      {
+        "mode": "grid",
+        "elements": 33,
+        "pins": 22,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "nantes/z13/phone",
+    "churches": 39,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 39,
+        "pins": 39,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 39,
+        "pins": 39,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 39,
+        "pins": 39,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 39,
+        "pins": 39,
+        "overlap": 10
+      },
+      {
+        "mode": "pins",
+        "elements": 39,
+        "pins": 39,
+        "overlap": 10
+      },
+      {
+        "mode": "grid",
+        "elements": 35,
+        "pins": 31,
+        "overlap": 6
+      },
+      {
+        "mode": "grid",
+        "elements": 33,
+        "pins": 29,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "angers/z11/phone",
+    "churches": 112,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 1,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "parish",
+        "elements": 27,
+        "pins": 4,
+        "overlap": 41
+      },
+      {
+        "mode": "pins",
+        "elements": 112,
+        "pins": 112,
+        "overlap": 56
+      },
+      {
+        "mode": "parish",
+        "elements": 27,
+        "pins": 4,
+        "overlap": 41
+      },
+      {
+        "mode": "parish",
+        "elements": 27,
+        "pins": 4,
+        "overlap": 41
+      },
+      {
+        "mode": "grid",
+        "elements": 67,
+        "pins": 46,
+        "overlap": 3
+      },
+      {
+        "mode": "grid",
+        "elements": 56,
+        "pins": 34,
+        "overlap": 7
+      }
+    ]
+  },
+  {
+    "scenario": "angers/z12/phone",
+    "churches": 60,
+    "results": [
+      {
+        "mode": "municipality",
+        "elements": 20,
+        "pins": 9,
+        "overlap": 20
+      },
+      {
+        "mode": "pins",
+        "elements": 60,
+        "pins": 60,
+        "overlap": 55
+      },
+      {
+        "mode": "pins",
+        "elements": 60,
+        "pins": 60,
+        "overlap": 55
+      },
+      {
+        "mode": "pins",
+        "elements": 60,
+        "pins": 60,
+        "overlap": 55
+      },
+      {
+        "mode": "pins",
+        "elements": 60,
+        "pins": 60,
+        "overlap": 55
+      },
+      {
+        "mode": "grid",
+        "elements": 39,
+        "pins": 28,
+        "overlap": 15
+      },
+      {
+        "mode": "grid",
+        "elements": 30,
+        "pins": 14,
+        "overlap": 7
+      }
+    ]
+  },
+  {
+    "scenario": "angers/z13/phone",
+    "churches": 25,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 25,
+        "pins": 25,
+        "overlap": 16
+      },
+      {
+        "mode": "pins",
+        "elements": 25,
+        "pins": 25,
+        "overlap": 16
+      },
+      {
+        "mode": "pins",
+        "elements": 25,
+        "pins": 25,
+        "overlap": 16
+      },
+      {
+        "mode": "pins",
+        "elements": 25,
+        "pins": 25,
+        "overlap": 16
+      },
+      {
+        "mode": "pins",
+        "elements": 25,
+        "pins": 25,
+        "overlap": 16
+      },
+      {
+        "mode": "grid",
+        "elements": 20,
+        "pins": 17,
+        "overlap": 0
+      },
+      {
+        "mode": "grid",
+        "elements": 18,
+        "pins": 12,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "mayenne/z9/phone",
+    "churches": 1047,
+    "results": [
+      {
+        "mode": "diocese",
+        "elements": 7,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "parish",
+        "elements": 83,
+        "pins": 9,
+        "overlap": 27
+      },
+      {
+        "mode": "parish",
+        "elements": 83,
+        "pins": 9,
+        "overlap": 27
+      },
+      {
+        "mode": "parish",
+        "elements": 83,
+        "pins": 9,
+        "overlap": 27
+      },
+      {
+        "mode": "parish",
+        "elements": 83,
+        "pins": 9,
+        "overlap": 27
+      },
+      {
+        "mode": "grid",
+        "elements": 153,
+        "pins": 6,
+        "overlap": 8
+      },
+      {
+        "mode": "grid",
+        "elements": 93,
+        "pins": 2,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "mayenne/z10/phone",
+    "churches": 247,
+    "results": [
+      {
+        "mode": "parish",
+        "elements": 30,
+        "pins": 2,
+        "overlap": 13
+      },
+      {
+        "mode": "parish",
+        "elements": 30,
+        "pins": 2,
+        "overlap": 13
+      },
+      {
+        "mode": "parish",
+        "elements": 30,
+        "pins": 2,
+        "overlap": 13
+      },
+      {
+        "mode": "parish",
+        "elements": 30,
+        "pins": 2,
+        "overlap": 13
+      },
+      {
+        "mode": "parish",
+        "elements": 30,
+        "pins": 2,
+        "overlap": 13
+      },
+      {
+        "mode": "grid",
+        "elements": 131,
+        "pins": 63,
+        "overlap": 8
+      },
+      {
+        "mode": "grid",
+        "elements": 83,
+        "pins": 16,
+        "overlap": 7
+      }
+    ]
+  },
+  {
+    "scenario": "mayenne/z11/phone",
+    "churches": 66,
+    "results": [
+      {
+        "mode": "parish",
+        "elements": 9,
+        "pins": 0,
+        "overlap": 0
+      },
+      {
+        "mode": "pins",
+        "elements": 66,
+        "pins": 66,
+        "overlap": 18
+      },
+      {
+        "mode": "pins",
+        "elements": 66,
+        "pins": 66,
+        "overlap": 18
+      },
+      {
+        "mode": "pins",
+        "elements": 66,
+        "pins": 66,
+        "overlap": 18
+      },
+      {
+        "mode": "pins",
+        "elements": 66,
+        "pins": 66,
+        "overlap": 18
+      },
+      {
+        "mode": "grid",
+        "elements": 57,
+        "pins": 50,
+        "overlap": 7
+      },
+      {
+        "mode": "grid",
+        "elements": 52,
+        "pins": 42,
+        "overlap": 4
+      }
+    ]
+  },
+  {
+    "scenario": "mayenne/z12/phone",
+    "churches": 19,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 26
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 26
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 26
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 26
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 26
+      },
+      {
+        "mode": "grid",
+        "elements": 16,
+        "pins": 15,
+        "overlap": 13
+      },
+      {
+        "mode": "grid",
+        "elements": 15,
+        "pins": 12,
+        "overlap": 13
+      }
+    ]
+  },
+  {
+    "scenario": "cantal/z9/phone",
+    "churches": 388,
+    "results": [
+      {
+        "mode": "parish",
+        "elements": 38,
+        "pins": 9,
+        "overlap": 21
+      },
+      {
+        "mode": "parish",
+        "elements": 38,
+        "pins": 9,
+        "overlap": 21
+      },
+      {
+        "mode": "parish",
+        "elements": 38,
+        "pins": 9,
+        "overlap": 21
+      },
+      {
+        "mode": "parish",
+        "elements": 38,
+        "pins": 9,
+        "overlap": 21
+      },
+      {
+        "mode": "parish",
+        "elements": 38,
+        "pins": 9,
+        "overlap": 21
+      },
+      {
+        "mode": "grid",
+        "elements": 93,
+        "pins": 19,
+        "overlap": 17
+      },
+      {
+        "mode": "grid",
+        "elements": 60,
+        "pins": 10,
+        "overlap": 7
+      }
+    ]
+  },
+  {
+    "scenario": "cantal/z10/phone",
+    "churches": 32,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 32,
+        "pins": 32,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 32,
+        "pins": 32,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 32,
+        "pins": 32,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 32,
+        "pins": 32,
+        "overlap": 47
+      },
+      {
+        "mode": "pins",
+        "elements": 32,
+        "pins": 32,
+        "overlap": 47
+      },
+      {
+        "mode": "grid",
+        "elements": 17,
+        "pins": 10,
+        "overlap": 12
+      },
+      {
+        "mode": "grid",
+        "elements": 16,
+        "pins": 8,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "cantal/z11/phone",
+    "churches": 19,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 32
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 32
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 32
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 32
+      },
+      {
+        "mode": "pins",
+        "elements": 19,
+        "pins": 19,
+        "overlap": 32
+      },
+      {
+        "mode": "grid",
+        "elements": 13,
+        "pins": 12,
+        "overlap": 0
+      },
+      {
+        "mode": "grid",
+        "elements": 12,
+        "pins": 10,
+        "overlap": 0
+      }
+    ]
+  },
+  {
+    "scenario": "cantal/z12/phone",
+    "churches": 3,
+    "results": [
+      {
+        "mode": "pins",
+        "elements": 3,
+        "pins": 3,
+        "overlap": 67
+      },
+      {
+        "mode": "pins",
+        "elements": 3,
+        "pins": 3,
+        "overlap": 67
+      },
+      {
+        "mode": "pins",
+        "elements": 3,
+        "pins": 3,
+        "overlap": 67
+      },
+      {
+        "mode": "pins",
+        "elements": 3,
+        "pins": 3,
+        "overlap": 67
+      },
+      {
+        "mode": "pins",
+        "elements": 3,
+        "pins": 3,
+        "overlap": 67
+      },
+      {
+        "mode": "grid",
+        "elements": 2,
+        "pins": 1,
+        "overlap": 100
+      },
+      {
+        "mode": "grid",
+        "elements": 1,
+        "pins": 0,
+        "overlap": 0
+      }
+    ]
+  }
+]
