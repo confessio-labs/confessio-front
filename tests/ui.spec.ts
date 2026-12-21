@@ -649,6 +649,56 @@ test.describe("map", () => {
       .toBe(true);
   });
 
+  test("clicking a bubble as large as the view zooms in", async ({ page }) => {
+    await stubApi(page);
+    await page.route(`${API}/search?*`, (route) => {
+      const params = new URL(route.request().url()).searchParams;
+      const [south, west, north, east] = [
+        "min_lat",
+        "min_lng",
+        "max_lat",
+        "max_lng",
+      ].map((k) => Number(params.get(k)));
+      return route.fulfill({
+        json: {
+          churches: [],
+          aggregations: [
+            {
+              type: "diocese",
+              name: "Diocèse de Lyon",
+              church_count: 548,
+              church_with_event_count: 300,
+              centroid_latitude: (south! + north!) / 2,
+              centroid_longitude: (west! + east!) / 2,
+              min_latitude: Math.min(south!, north!),
+              max_latitude: Math.max(south!, north!),
+              min_longitude: Math.min(west!, east!),
+              max_longitude: Math.max(west!, east!),
+              identifiers: ["lyon"],
+            },
+          ],
+        },
+      });
+    });
+
+    const latSpan = () => {
+      const param = new URL(page.url()).searchParams.get("bounds");
+      if (!param) return null;
+      const [south, , north] = param.split(",").map(Number);
+      return north! - south!;
+    };
+
+    await page.goto("/?bounds=45.4,3.7,46.3,5.1");
+    const bubble = page.locator(".aggregation-marker-count");
+    await expect(bubble).toHaveText("548");
+    await expect.poll(latSpan).not.toBeNull();
+    const before = latSpan()!;
+
+    await bubble.click();
+
+    await expect.poll(latSpan).toBeLessThan(before * 0.6);
+  });
+
   const trackBasemapRequests = (page: Page) => {
     const requests = { selfHosted: [] as string[], maptiler: [] as string[] };
     page.on("request", (req) => {

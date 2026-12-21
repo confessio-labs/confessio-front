@@ -135,10 +135,18 @@ export const AggregationMarker = ({
     })
       .addTo(map)
       .on("click", () => {
-        map.flyToBounds([
+        const bounds = L.latLngBounds(
           [max_latitude, min_longitude],
           [min_latitude, max_longitude],
-        ]);
+        );
+        // A bubble's extent can be as large as the view (a diocese, clipped
+        // to the visible box), in which case fitting it would only pan and
+        // the same bubbles would come back.
+        const zoom = Math.min(
+          map.getMaxZoom(),
+          Math.max(map.getBoundsZoom(bounds), map.getZoom() + 1),
+        );
+        map.flyTo(bounds.getCenter(), zoom);
       });
 
     return () => {
