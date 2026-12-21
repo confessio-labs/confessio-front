@@ -873,3 +873,113 @@ test.describe("home page content — CMS outage", () => {
     await expect.poll(() => homeHtml(request)).not.toContain(CMS_TITLE);
   });
 });
+
+// Runs its own `next start` whose server-side API calls go to a stub, so the
+// church's schedule can change between two visits — the only way a cache
+// shared across server requests shows up.
+test.describe("church card — server data is per request", () => {
+  test.describe.configure({ mode: "serial" });
+
+  const STUB_PORT = 3198;
+  const APP = "http://localhost:3102";
+
+  const dayInDays = (n: number) => {
+    const d = new Date();
+    d.setDate(d.getDate() + n);
+    return d;
+  };
+  const eventOn = (d: Date) => {
+    const day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    return {
+      start: `${day}T10:00:00`,
+      end: `${day}T11:00:00`,
+      schedules_indices: [],
+      source_has_been_moderated: false,
+      periods: [],
+    };
+  };
+  const dayLabel = (d: Date) =>
+    d.toLocaleDateString("fr-FR", { day: "numeric", month: "numeric" });
+
+  const firstVisitDay = dayInDays(2);
+  const secondVisitDay = dayInDays(5);
+  let events = [eventOn(firstVisitDay)];
+  let stub: Server;
+  let app: ChildProcess;
+
+  test.beforeAll(async () => {
+    stub = createServer((req, res) => {
+      res.writeHead(200, { "content-type": "application/json" });
+      res.end(
+        JSON.stringify(
+          req.url?.startsWith("/church/") ? { ...churchDetails, events } : [],
+        ),
+      );
+    }).listen(STUB_PORT);
+
+    app = spawn(
+      process.execPath,
+      [
+        "--import",
+        "./tests/fixtures/redirect-api.mjs",
+        "node_modules/next/dist/bin/next",
+        "start",
+        "-p",
+        "3102",
+      ],
+      {
+        env: { ...process.env, STUB_API_URL: `http://localhost:${STUB_PORT}` },
+        stdio: "ignore",
+      },
+    );
+    await expect
+      .poll(
+        async () => {
+          try {
+            return (await fetch(`${APP}/api/health`)).ok;
+          } catch {
+            return false;
+          }
+        },
+        { timeout: 30_000 },
+      )
+      .toBe(true);
+  });
+
+  test.afterAll(async () => {
+    app?.kill();
+    stub?.close();
+  });
+
+  test("a second visit renders the church's current schedule", async ({
+    browser,
+    request,
+  }) => {
+    const url = `${APP}/church/${CHURCH_UUID}`;
+    expect(await (await request.get(url)).text()).toContain(
+      dayLabel(firstVisitDay),
+    );
+
+    events = [eventOn(secondVisitDay)];
+    const html = await (await request.get(url)).text();
+    expect(html).toContain(dayLabel(secondVisitDay));
+    expect(html).not.toContain(dayLabel(firstVisitDay));
+
+    const context = await browser.newContext({ timezoneId: "Europe/Paris" });
+    const page = await context.newPage();
+    const hydrationErrors: string[] = [];
+    page.on("console", (msg) => {
+      if (msg.type() === "error" && /hydrat|#418/i.test(msg.text())) {
+        hydrationErrors.push(msg.text());
+      }
+    });
+    page.on("pageerror", (err) => {
+      if (/hydrat|#418/i.test(err.message)) hydrationErrors.push(err.message);
+    });
+    await stubApi(page, { events });
+    await page.goto(url, { waitUntil: "networkidle" });
+    await expect(page.getByText(dayLabel(secondVisitDay)).first()).toBeVisible();
+    expect(hydrationErrors, "church card mismatched on hydration").toEqual([]);
+    await context.close();
+  });
+});
